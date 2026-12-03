@@ -15,7 +15,7 @@ permissions:
 jobs:
   code_coverage:
     name: Operator Pull Request
-    uses: stakater/.github/.github/workflows/pull_request_coverage.yaml@d851902de2ed81f05525989314551af6a73c217c # main
+    uses: stakater/.github/.github/workflows/pull_request_coverage.yaml@ccd16f35d739f9c57103d1fce3d544f395a6e654 # main
     with:
       ENABLE_LINTING: true
       ENABLE_UNIT_TESTS: true
