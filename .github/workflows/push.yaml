@@ -18,7 +18,7 @@ permissions:
 jobs:
   push-operator:
     name: Push Operator
-    uses: stakater/.github/.github/workflows/operator_push.yaml@ccd16f35d739f9c57103d1fce3d544f395a6e654 # main
+    uses: stakater/.github/.github/workflows/operator_push.yaml@875eca5a25b7a1369e3652065091e706bc1154eb # main
     secrets:
       SLACK_WEBHOOK_URL: ${{ secrets.STAKATER_DELIVERY_SLACK_WEBHOOK }}
       CONTAINER_REGISTRY_URL: ghcr.io/stakater
