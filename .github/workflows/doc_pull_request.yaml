@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   doc_qa:
-    uses: stakater/.github/.github/workflows/pull_request_doc_qa.yaml@875eca5a25b7a1369e3652065091e706bc1154eb # main
+    uses: stakater/.github/.github/workflows/pull_request_doc_qa.yaml@781bed758c1146a564b5c28c0eda3406e8c32713 # main
     with:
       MD_CONFIG: .github/md_config.json
       DOC_SRC: README.md
