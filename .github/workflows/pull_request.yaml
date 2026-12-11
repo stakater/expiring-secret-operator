@@ -20,7 +20,7 @@ permissions:
 jobs:
   operator-pull-request:
     name: Operator Pull Request
-    uses: stakater/.github/.github/workflows/operator_pull_request.yaml@875eca5a25b7a1369e3652065091e706bc1154eb # main
+    uses: stakater/.github/.github/workflows/operator_pull_request.yaml@781bed758c1146a564b5c28c0eda3406e8c32713 # main
     secrets:
       CONTAINER_REGISTRY_URL: ghcr.io/stakater
       CONTAINER_REGISTRY_USERNAME: stakater-user
